@@ -1,0 +1,308 @@
+{
+  "total": 50,
+  "correct": 50,
+  "accuracy": 100,
+  "method": "Author-labelled synthetic questions; not independently validated",
+  "rows": [
+    {
+      "question": "Define software maintenance.",
+      "expected": 1,
+      "predicted": 1,
+      "correct": true
+    },
+    {
+      "question": "List the six Bloom taxonomy levels.",
+      "expected": 1,
+      "predicted": 1,
+      "correct": true
+    },
+    {
+      "question": "Name the four maintenance types.",
+      "expected": 1,
+      "predicted": 1,
+      "correct": true
+    },
+    {
+      "question": "State the meaning of a legacy system.",
+      "expected": 1,
+      "predicted": 1,
+      "correct": true
+    },
+    {
+      "question": "Identify the components of a compiler.",
+      "expected": 1,
+      "predicted": 1,
+      "correct": true
+    },
+    {
+      "question": "Recall the formula for a weighted mean.",
+      "expected": 1,
+      "predicted": 1,
+      "correct": true
+    },
+    {
+      "question": "What is a database index?",
+      "expected": 1,
+      "predicted": 1,
+      "correct": true
+    },
+    {
+      "question": "Name the phases of reverse engineering.",
+      "expected": 1,
+      "predicted": 1,
+      "correct": true
+    },
+    {
+      "question": "List three software quality attributes.",
+      "expected": 1,
+      "predicted": 1,
+      "correct": true
+    },
+    {
+      "question": "Explain how a compiler translates source code.",
+      "expected": 2,
+      "predicted": 2,
+      "correct": true
+    },
+    {
+      "question": "Describe the purpose of a regression test.",
+      "expected": 2,
+      "predicted": 2,
+      "correct": true
+    },
+    {
+      "question": "Summarize the main idea of program slicing.",
+      "expected": 2,
+      "predicted": 2,
+      "correct": true
+    },
+    {
+      "question": "Explain why legacy systems are maintained.",
+      "expected": 2,
+      "predicted": 2,
+      "correct": true
+    },
+    {
+      "question": "Interpret the meaning of a high pass rate.",
+      "expected": 2,
+      "predicted": 2,
+      "correct": true
+    },
+    {
+      "question": "Describe the difference between a module and a component.",
+      "expected": 2,
+      "predicted": 2,
+      "correct": true
+    },
+    {
+      "question": "Explain in your own words how JWT authentication works.",
+      "expected": 2,
+      "predicted": 2,
+      "correct": true
+    },
+    {
+      "question": "Summarize the benefits of refactoring.",
+      "expected": 2,
+      "predicted": 2,
+      "correct": true
+    },
+    {
+      "question": "Illustrate the concept of coupling with an example.",
+      "expected": 2,
+      "predicted": 2,
+      "correct": true
+    },
+    {
+      "question": "Calculate the weighted score for 8/10 and 30/50 with equal weights.",
+      "expected": 3,
+      "predicted": 3,
+      "correct": true
+    },
+    {
+      "question": "Apply the given formula to compute the pass rate.",
+      "expected": 3,
+      "predicted": 3,
+      "correct": true
+    },
+    {
+      "question": "Use the slicing algorithm on the supplied program.",
+      "expected": 3,
+      "predicted": 3,
+      "correct": true
+    },
+    {
+      "question": "Solve the given cyclomatic complexity exercise.",
+      "expected": 3,
+      "predicted": 3,
+      "correct": true
+    },
+    {
+      "question": "Implement the specified validation rule in this function.",
+      "expected": 3,
+      "predicted": 3,
+      "correct": true
+    },
+    {
+      "question": "Demonstrate how to use the provided API to retrieve a course.",
+      "expected": 3,
+      "predicted": 3,
+      "correct": true
+    },
+    {
+      "question": "Compute the mean of 40, 60 and 80.",
+      "expected": 3,
+      "predicted": 3,
+      "correct": true
+    },
+    {
+      "question": "Apply a sorting algorithm to the given array.",
+      "expected": 3,
+      "predicted": 3,
+      "correct": true
+    },
+    {
+      "question": "Analyze the dependencies between the modules in this code.",
+      "expected": 4,
+      "predicted": 4,
+      "correct": true
+    },
+    {
+      "question": "Break the report generator into its data and presentation responsibilities.",
+      "expected": 4,
+      "predicted": 4,
+      "correct": true
+    },
+    {
+      "question": "Examine the causes of the incorrect pass percentage.",
+      "expected": 4,
+      "predicted": 4,
+      "correct": true
+    },
+    {
+      "question": "Differentiate the input and output dependencies in the given slice.",
+      "expected": 4,
+      "predicted": 4,
+      "correct": true
+    },
+    {
+      "question": "Compare the internal structures of the two architectures.",
+      "expected": 4,
+      "predicted": 4,
+      "correct": true
+    },
+    {
+      "question": "Investigate which statements influence the final score.",
+      "expected": 4,
+      "predicted": 4,
+      "correct": true
+    },
+    {
+      "question": "Distinguish the causes of failure from the symptoms in this trace.",
+      "expected": 4,
+      "predicted": 4,
+      "correct": true
+    },
+    {
+      "question": "Analyze the relationship between test failures and recent changes.",
+      "expected": 4,
+      "predicted": 4,
+      "correct": true
+    },
+    {
+      "question": "Evaluate the proposed database against the stated constraints.",
+      "expected": 5,
+      "predicted": 5,
+      "correct": true
+    },
+    {
+      "question": "Justify your choice between two deployment options.",
+      "expected": 5,
+      "predicted": 5,
+      "correct": true
+    },
+    {
+      "question": "Critique the evidence supporting this architectural decision.",
+      "expected": 5,
+      "predicted": 5,
+      "correct": true
+    },
+    {
+      "question": "Judge whether the test coverage is sufficient and defend your answer.",
+      "expected": 5,
+      "predicted": 5,
+      "correct": true
+    },
+    {
+      "question": "Recommend a design and justify it against the requirements.",
+      "expected": 5,
+      "predicted": 5,
+      "correct": true
+    },
+    {
+      "question": "Assess the quality of the proposed migration plan.",
+      "expected": 5,
+      "predicted": 5,
+      "correct": true
+    },
+    {
+      "question": "Which solution is preferable under the given budget? Defend your decision.",
+      "expected": 5,
+      "predicted": 5,
+      "correct": true
+    },
+    {
+      "question": "Evaluate the risks and benefits of the proposed refactoring.",
+      "expected": 5,
+      "predicted": 5,
+      "correct": true
+    },
+    {
+      "question": "Design a new architecture for a course reporting system.",
+      "expected": 6,
+      "predicted": 6,
+      "correct": true
+    },
+    {
+      "question": "Create a test plan for the authentication module.",
+      "expected": 6,
+      "predicted": 6,
+      "correct": true
+    },
+    {
+      "question": "Develop an original algorithm to detect unusual marks.",
+      "expected": 6,
+      "predicted": 6,
+      "correct": true
+    },
+    {
+      "question": "Propose a migration strategy for the legacy database.",
+      "expected": 6,
+      "predicted": 6,
+      "correct": true
+    },
+    {
+      "question": "Construct a prototype of a faculty dashboard.",
+      "expected": 6,
+      "predicted": 6,
+      "correct": true
+    },
+    {
+      "question": "Formulate a new workflow for reviewing AI suggestions.",
+      "expected": 6,
+      "predicted": 6,
+      "correct": true
+    },
+    {
+      "question": "Build a solution that combines reports from multiple courses.",
+      "expected": 6,
+      "predicted": 6,
+      "correct": true
+    },
+    {
+      "question": "Design a schema for storing reviewed AI recommendations.",
+      "expected": 6,
+      "predicted": 6,
+      "correct": true
+    }
+  ]
+}

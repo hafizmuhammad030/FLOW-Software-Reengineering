@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FLOW · Bloom review</title>
+<style>body{font:16px system-ui;background:#eef2f7;color:#16243b;margin:0}main{max-width:650px;margin:36px auto;background:white;padding:28px;border-radius:14px}input,textarea,select,button{font:inherit;padding:10px;border:1px solid #aab8ca;border-radius:7px;box-sizing:border-box;width:100%;margin:5px 0 12px}button{background:#174b91;color:white;cursor:pointer}label{display:block;font-weight:600}small{color:#526478}#status{white-space:pre-wrap}h1{margin-top:0}</style>
+<main><h1>Bloom question review</h1><p>Get a suggested level, review the reason, and save your decision.</p>
+<section id="login"><label>Email<input id="email" type="email"></label><label>Password<input id="password" type="password"></label><button id="sign">Sign in</button></section>
+<section id="review" hidden><label>Course<select id="course"></select></label><label>Assessment<input id="assessment" value="Midterm"></label><label>Marks<input id="marks" type="number" min="0" value="5"></label>
+<label>Full question<textarea id="question" rows="4" maxlength="2000"></textarea></label><button id="suggest">Get AI suggestion</button>
+<label>Reviewed level<select id="level"><option value="1">1 Remember</option><option value="2">2 Understand</option><option value="3">3 Apply</option><option value="4">4 Analyze</option><option value="5">5 Evaluate</option><option value="6">6 Create</option></select></label>
+<label>Review reason<textarea id="reason" maxlength="240"></textarea></label><button id="save">Save reviewed question</button></section><p id="status" role="status"></p></main>
+<script>
+let token='', suggestedText='';
+const el=id=>document.getElementById(id);
+async function api(path,method='GET',data){
+ const r=await fetch(path,{method,headers:{'Content-Type':'application/json',...(token?{Authorization:'Bearer '+token}:{})},...(data?{body:JSON.stringify(data)}:{})});
+ const out=await r.json();if(!r.ok)throw Error(out.error||'Request failed');return out;
+}
+function run(fn){return async()=>{el('status').textContent='Working…';try{await fn()}catch(e){el('status').textContent=e.message}}}
+el('sign').onclick=run(async()=>{const a=await api('/api/login','POST',{email:el('email').value,password:el('password').value});token=a.token;el('password').value='';const courses=await api('/api/courses');el('course').replaceChildren(...courses.map(c=>new Option(c.code+' · '+c.title,c._id)));el('login').hidden=true;el('review').hidden=false;el('status').textContent='Signed in.'});
+el('suggest').onclick=run(async()=>{const text=el('question').value;const a=await api('/api/bloom/ai','POST',{text});suggestedText=text;el('level').value=a.level;el('reason').value=a.reason;el('status').textContent='AI suggestion: '+a.name+'. Review before saving.'});
+el('save').onclick=run(async()=>{const text=el('question').value;if(!text.trim() || !el('reason').value.trim())throw Error('Enter a question and a review reason.');await api('/api/courses/'+el('course').value+'/questions/reviewed','POST',{text,level:Number(el('level').value),reason:el('reason').value,assessmentName:el('assessment').value,marks:Number(el('marks').value)});suggestedText='';el('status').textContent='Reviewed question saved.'});
+</script></html>
