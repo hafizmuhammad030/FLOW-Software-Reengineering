@@ -1,0 +1,9 @@
+# FLOW Phase 2 local integration kit
+
+Based on the v1.0 server, Bloom, database, seed and statistics files. The v1.0 tag does not contain the public UI or test directory referenced by its README and package scripts. This kit adds a standalone review screen at /bloom-ai.html and a new native Node test suite. It is not a complete replacement for the original UI.
+
+Requires Node 20+ and a local Ollama installation. Install dependencies with npm install. Start Ollama, pull a locally supported model (for example qwen3:4b), then set OLLAMA_MODEL and JWT_SECRET in the environment. OLLAMA_URL defaults to http://127.0.0.1:11434. Use a strong unique JWT_SECRET; the inherited development fallback is unsafe for deployment. Run npm run seed once in a disposable FLOW_DATA directory and npm start. Open http://localhost:3000/bloom-ai.html and sign in with a seeded instructor, coordinator or admin. Access to reviewed saves is restricted by course assignment. Do not expose Ollama publicly.
+
+Run node --test tests/phase2.test.js. These tests use a local HTTP test double and do not measure model accuracy. The optional tests/demo-harness.js is a simulated UI harness only. The original npm test script references a missing v1.0 test file; use the command above. The model and complete Express integration were not run in the report environment because Ollama and npm dependencies were unavailable. Review and merge into the full project before deployment. Use a course-assigned account and verify the live model and save flow. Measure accuracy on 50 independently labelled questions before claiming the 85% target.
+
+Statistics now normalize earned weight to the weight of recorded marks per student. Missing and invalid marks are excluded, zero is included, and a student without valid marks has a null total. Check report and UI handling of null totals and explain the denominator to users. No database migration is required for this calculation change.

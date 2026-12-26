@@ -1,0 +1,39 @@
+npm warn Unknown env config "http-proxy". This will stop working in the next major version of npm. See `npm help npmrc` for supported config options.
+
+> flow@2.0.0 test
+> node --test tests/refactor.test.cjs tests/ai.test.cjs tests/http.test.cjs
+
+✔ Local model classifies a full question (1974.487624ms)
+✔ Invalid Bloom input rejected (0.794012ms)
+✔ CQI draft uses measured section values (63.481216ms)
+✔ Warning evidence respects thresholds and missing scores (75.002121ms)
+✔ Assistant grounds weakest section in data (34.643609ms)
+✔ Document extraction finds question candidates (31.31675ms)
+✔ HTTP demo: login, scoped insights, upload review, CQI and PDF (5089.021976ms)
+✔ Bloom v1/refactor parity 0 (5.058808ms)
+✔ Bloom v1/refactor parity 1 (0.749064ms)
+✔ Bloom v1/refactor parity 2 (0.211758ms)
+✔ Bloom v1/refactor parity 3 (0.152125ms)
+✔ Bloom v1/refactor parity 4 (0.689953ms)
+✔ Bloom v1/refactor parity 5 (2.124397ms)
+✔ Bloom v1/refactor parity 6 (0.243733ms)
+✔ Bloom v1/refactor parity 7 (0.123331ms)
+✔ Bloom v1/refactor parity 8 (0.173356ms)
+✔ Bloom v1/refactor parity 9 (0.350668ms)
+✔ Bloom v1/refactor parity 10 (0.143061ms)
+✔ Bloom v1/refactor parity 11 (0.124632ms)
+✔ Statistics v1/refactor parity 0 (0.402485ms)
+✔ Statistics v1/refactor parity 1 (1.365324ms)
+✔ Statistics v1/refactor parity 2 (2.906515ms)
+✔ Statistics v1/refactor parity 3 (0.209093ms)
+✔ Statistics v1/refactor parity 4 (0.1171ms)
+✔ Phase 2 correction normalizes assessed weight (0.441684ms)
+✔ Zero is valid and missing is excluded (0.134776ms)
+ℹ tests 26
+ℹ suites 0
+ℹ pass 26
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5637.757697

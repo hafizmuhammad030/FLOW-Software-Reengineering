@@ -1,0 +1,32 @@
+{
+  "name": "flow",
+  "version": "2.0.0",
+  "description": "FLOW local re-engineering demonstration",
+  "main": "index.js",
+  "scripts": {
+    "test": "node --test tests/refactor.test.cjs tests/ai.test.cjs tests/http.test.cjs",
+    "start": "node server.js",
+    "seed": "node seed.js",
+    "measure": "node tests/measure.cjs",
+    "accuracy": "node tests/accuracy.cjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@huggingface/transformers": "^3.8.1",
+    "@seald-io/nedb": "^4.1.2",
+    "bcryptjs": "^3.0.3",
+    "express": "^4.22.3",
+    "jsonwebtoken": "^9.0.3",
+    "mammoth": "^1.13.1",
+    "multer": "^2.5.0",
+    "pdf-parse": "^2.4.5",
+    "pdfkit": "^0.20.2",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "acorn": "^8.19.2",
+    "acorn-walk": "^8.3.5"
+  }
+}

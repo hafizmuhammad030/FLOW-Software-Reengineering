@@ -1,0 +1,82 @@
+{
+  "scope": "Production root JS files only; excludes tests, HTML, dependencies and model files",
+  "v1": {
+    "files": 5,
+    "lines": 329
+  },
+  "v2": {
+    "files": 9,
+    "lines": 662
+  },
+  "complexity": {
+    "bloomV1": {
+      "suggest": {
+        "cc": 5,
+        "start": 12,
+        "end": 20
+      }
+    },
+    "bloomRefactor": {
+      "findVerb": {
+        "cc": 3,
+        "start": 11,
+        "end": 16
+      },
+      "suggest": {
+        "cc": 4,
+        "start": 17,
+        "end": 24
+      }
+    },
+    "statsV1": {
+      "studentTotals": {
+        "cc": 1,
+        "start": 5,
+        "end": 15
+      },
+      "sectionStats": {
+        "cc": 2,
+        "start": 17,
+        "end": 27
+      }
+    },
+    "statsRefactor": {
+      "weightedTotal": {
+        "cc": 4,
+        "start": 4,
+        "end": 11
+      },
+      "studentTotals": {
+        "cc": 1,
+        "start": 12,
+        "end": 14
+      },
+      "summarize": {
+        "cc": 2,
+        "start": 15,
+        "end": 22
+      },
+      "sectionStats": {
+        "cc": 1,
+        "start": 23,
+        "end": 23
+      }
+    }
+  },
+  "timingMs": {
+    "coldModel": 494.82368499999995,
+    "v1Median": 0.016102000000046246,
+    "v1P95": 1.157175000000052,
+    "v2Median": 27.531744000000003,
+    "v2P95": 47.231283000000076,
+    "samples": 30
+  },
+  "example": {
+    "level": 5,
+    "name": "Evaluate",
+    "reason": "The question most closely matches this task: Judge alternatives against criteria, justify a decision or critique evidence.",
+    "similarity": 0.309,
+    "reviewSuggested": false,
+    "source": "local semantic model + task cues"
+  }
+}
